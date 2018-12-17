@@ -1,1 +1,1 @@
-Welcome to the Sindrome-de-Capgras wiki!
+Welcome to the Sindrome-de-Capgras wiki!lkjñjlñj
