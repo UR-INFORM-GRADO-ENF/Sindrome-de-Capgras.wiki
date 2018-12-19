@@ -59,6 +59,8 @@ Neuroquímico: alteración funcional subyacente relacionada con un aumento de la
 Presentación del caso
 Paciente de sexo masculino, de 31 años, sin antecedentes clínicos de importancia, excepto por policonsumo de sustancias psicoactivas (marihauna, cocaína, alcohol, psicofármacos) desde los 20 años. No se conocen antecedentes psiquiátricos.
 El paciente es llevado a un servicio de urgencias por presentar un cuadro de excitación psicomotriz secundario al consumo de cocaína. La esposa relata que luego del consumo de cocaína, el paciente la agrede verbalmente refiriéndole, que ella (su esposa) no es ella, que es una impostora que ha sustituido a la verdadera esposa. Esta situación es de carácter transitorio y solo posterior al consumo de cocaína. Al examen y después del tratamiento instituido, las funciones mentales superiores y la exploración neurológica se presentaron dentro de parámetros normales.
+
+
 **Link:**
 https://github.com/UR-INFORM-GRADO-ENF/Sindrome-de-Capgras/blob/master/Articulo%20Andrea.pdf
 
