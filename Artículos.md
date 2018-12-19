@@ -1,7 +1,7 @@
 Artículo 1 (Michelle Beltrán)
 
 # Título del artículo: Propuesta de una batería neuropsicológica para la exploración del síndrome de Capgras 
-## Resumen:
+## Abstracto:
 El síndrome de Capgras es el más frecuente de los síndromes de falsa identificación delirante. Se puede presentar tanto en enfermedades clásicamente psiquiátricas como en patología orgánica. Su estudio se ha planteado desde modelos cognitivistas y posteriormente neuropsiquiátricos, tanto de desconexión como de lateralización. Desde el punto de vista neuropsiquiátrico el síndrome de Capgras aparecería tras afectación bifrontal y de regiones temporales y límbicas derechas, produciéndose un fallo a la hora de conciliar la información sobre el reconocimiento y las emociones. Este fallo se debería a la alteración de las funciones de monitorización de la realidad, de la automonitorización, la memoria y la sensación de familiaridad. La preservación del hemisferio izquierdo sería necesaria para la producción de la respuesta delirante. No parece existir un patrón diferencial en función de la etiología, subyaciendo en todos los casos una alteración común neuropsiquiátrica. Partiendo de los modelos teóricos, y de los hallazgos clínicos en la valoración de casos, se propone una batería neuropsicológica que resulte sensible a los principales déficits esperables en el síndrome de Capgras.
 
 ## Resumen del estudio:
@@ -32,5 +32,35 @@ Funciones ejecutivas
 
 **Link:**
 https://github.com/UR-INFORM-GRADO-ENF/Sindrome-de-Capgras/blob/master/Art%C3%ADculo%20Michelle.pdf
+
+
+Artículo 2 (Andrea Sánchez)
+# Título: Síndrome de Capgras asociado al consumo de sustancias psicoactivas
+
+## Abstracto:
+Introducción
+El síndrome de Capgras ha sido descrito originariamente como un síntoma psiquiátrico, sin embargo en los últimos años se han incrementado notablemente los reportes de pacientes con este síndrome entre pacientes con enfermedades neurológicas, metabólicas, infecciosas y consumo de alcohol. Se han propuesto diferentes hipótesis para explicar la neurobiología de este síntoma tan particular, alteraciones en el circuito de la dopamina y disfunciones específicas en el procesamiento de los rostros.
+Caso
+En este trabajo se presenta un caso nuevo de síndrome de Capgras asociado a la intoxicación aguda por cocaína, de tipo transitorio y reversible.
+Discusión
+Se analizan las bases neurobiológicas de dicho síndrome y su correlación con las alteraciones secundarias al consumo de cocaína. Así, el síndrome de Capgras podría ser la expresión de alteraciones funcionales a nivel frontotemporal y la región paralímbica secundarias al consumo de sustancias psicoactivas como la cocaína.
+
+## Resumen del estudio:
+Causas: Antes se creía que solo estaba asociado a la esquizofrenia, sin embargo, se han reportado casos de este cuadro en diferentes patologías: Alzheimer, esclerosis múltiple, enfermedades metabólicas, infecciones o neurológicas, abuso
+de sustancias o alcohol. Se estima que el Sc se da aprox. en el 4% de los pacientes psicóticos, de los cuales un 60% presentan esquizofrenia paranoide, y entre un 20 y un 30% de los pacientes Alzheimer.
+
+Objetivo: del presente artículo es analizar las diferentes hipótesis neurobiológicas propuestas y relacionarlas con un caso reportado, donde el SC se da en el contexto de una intoxicación aguda por cocaína, siendo este síntoma de características reversible y autolimitado. Si bien se han reportado casos relacionados con el consumo de alcohol 21,22 ,
+según nuestro conocimiento se trata del primer caso de SC asociado al consumo de cocaína.
+
+Hipótesis neurobiológicas propuestas para el síndrome de Capgras
+
+Psicoanalítico: el cuadro se fue reportando a otras enfermedades: esquizofrenia, alzheimer…
+Neuroquímico: alteración funcional subyacente relacionada con un aumento de la actividad en el circuito de la dopamina.
+Presentación del caso
+Paciente de sexo masculino, de 31 años, sin antecedentes clínicos de importancia, excepto por policonsumo de sustancias psicoactivas (marihauna, cocaína, alcohol, psicofármacos) desde los 20 años. No se conocen antecedentes psiquiátricos.
+El paciente es llevado a un servicio de urgencias por presentar un cuadro de excitación psicomotriz secundario al consumo de cocaína. La esposa relata que luego del consumo de cocaína, el paciente la agrede verbalmente refiriéndole, que ella (su esposa) no es ella, que es una impostora que ha sustituido a la verdadera esposa. Esta situación es de carácter transitorio y solo posterior al consumo de cocaína. Al examen y después del tratamiento instituido, las funciones mentales superiores y la exploración neurológica se presentaron dentro de parámetros normales.
+**Link:**
+https://github.com/UR-INFORM-GRADO-ENF/Sindrome-de-Capgras/blob/master/Articulo%20Andrea.pdf
+
 
 
