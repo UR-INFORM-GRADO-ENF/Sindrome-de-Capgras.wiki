@@ -10,10 +10,10 @@ Resumen del estudio:
 Proponer un protocolo o batería neuropsicológica que permita la adecuada evaluación del síndrome de Capgras en sujetos ancianos con y sin un proceso de demencia base. 
 Para la revisión bibliográfica de los modelos teóricos y de las propuestas de funciones a valorar neuropsicológicamente, se recurrió a la búsqueda a través de las bases de datos PUBMED, Cochrane, PsycInfo, EMBASE, y Psychology and Behavioral Sciences Collection, desde 1979 hasta 2010.
 
-******-CASOS CLINICOS: ******
+**CASOS CLINICOS:**
 - Paciente con disfunción del hemisferio derecho (deficits de memoria visual, organización verbal).
 - Paciente con daño cerebral mediante TAC, EEG y signos neurológicos propios de disfunción parietal : apraxia digital, agnosia visual, fallos en localización cutánea. 
-- Paciente de 59 años con alteraciones cognitivas y síndrome de capgras, al que se le realizaron test específicos de procesamiento facial (reconocimeitnos de caras familiares, famosos o reconocimeinto faciales). El paciente presentaba un claro síndrome frontal de rápido declive, pero mantenía el reconocimiento facial y deemociones, la memoria era adecuada. Pero, tendia a falsos reconocimientos de rostros desconocidos. Por otra parte, el fallo prefrontal le predisponía a aceptar como real la falsa creencia de encontrarse frente a un duplicado.
+- Paciente de 59 años con alteraciones cognitivas y síndrome de capgras, al que se le realizaron test específicos de procesamiento facial (reconocimientos de caras familiares, famosos o reconocimiento faciales). El paciente presentaba un claro síndrome frontal de rápido declive, pero mantenía el reconocimiento facial y de emociones, la memoria era adecuada. Pero, tendía a falsos reconocimientos de rostros desconocidos. Por otra parte, el fallo prefrontal le predisponía a aceptar como real la falsa creencia de encontrarse frente a un duplicado.
 
 ****Propuesta de protocolo de exploración neuropsicológica en el síndrome de Capgras****
 - Capacidades generalmente alteradas en el síndrome de Capgras:
@@ -24,7 +24,7 @@ Para la revisión bibliográfica de los modelos teóricos y de las propuestas de
 
 ****RESULTADOS:****
 - El síndrome no impide mantener la capacidad de razonamiento ni la caída del nivel de inteligencia premórbido en general. 
-- Las enfermedades con demencia, la afectación cerebral puede variar y dependiendo de las áreas afectadas los perfiles neuropsicológicos que pueden o no compartir fallos cognitivos con el síndrome de capgras. Por ello es necesario completar la exploracion neuropsicológica con pruebas que permitan un disgnostico diferencial entre un síndrome de capgras en un paciente con demencia de base y un síndrome de capgras en un envejecimiento normal.  Para ello hay que considerar las manifestaciones neuropsicológicas tempranas de la demencia:
+- Las enfermedades con demencia, la afectación cerebral puede variar y dependiendo de las áreas afectadas los perfiles neuropsicológicos que pueden o no compartir fallos cognitivos con el síndrome de capgras. Por ello es necesario completar la exploración neuropsicológica con pruebas que permitan un diagnostico diferencial entre un síndrome de capgras en un paciente con demencia de base y un síndrome de capgras en un envejecimiento normal.  Para ello hay que considerar las manifestaciones neuropsicológicas tempranas de la demencia:
 Alteraciones de memoria 
 Lenguaje
 Apraxia: alteraciones frecuentes de las praxias constructivas, que incluyen dibujar y copiar figuras geométricas.     También de las praxias gestuales (imitación, uso de objetos).
