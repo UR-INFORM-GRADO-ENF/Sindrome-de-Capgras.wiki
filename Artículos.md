@@ -1,4 +1,4 @@
-Artículo 1
+Artículo 1 (Michelle Beltrán)
 
 # Título del artículo: Propuesta de una batería neuropsicológica para la exploración del síndrome de Capgras 
 Resumen:
@@ -30,6 +30,7 @@ Lenguaje
 Apraxia: alteraciones frecuentes de las praxias constructivas, que incluyen dibujar y copiar figuras geométricas.     También de las praxias gestuales (imitación, uso de objetos).
 Funciones ejecutivas
 
+Link:
 https://github.com/UR-INFORM-GRADO-ENF/Sindrome-de-Capgras/blob/master/Art%C3%ADculo%20Michelle.pdf
 
 
