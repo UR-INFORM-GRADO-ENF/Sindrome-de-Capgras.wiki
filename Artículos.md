@@ -85,5 +85,5 @@ Se pretende utilizar un cuestionario estructurado (Anexo C), entrevistas persona
 3.Resultados esperados
 se espera que dicha terapia tenga un impacto positivo en las pacientes diagnosticadas con el síndrome. Como se mencionó anteriormente, el pilar fundamental de la Terapia Cognitivo Conductual es la detección de las cogniciones erróneas, para poder trabarlas en conjunto con el paciente y que éste se pueda desempeñar de manera funcional, tanto a nivel social, como personal y laboral. En cuanto a la aplicación de la metodología propuesta, se espera que al administrar el Cuestionario estructurado para las pacientes diagnosticadas con el Síndrome de Capgras (Anexo C), antes del tratamiento, la tendencia de respuesta sea en los números más bajos, resumiéndose prácticamente en el nivel de intensidad 1 o máximo 2, y después de la exposición a la Terapia Cognitivo Conductual, la tendencia de respuestas sea en números altos, ya sea en un nivel 4 o 5. Esto demostraría de manera clara que la Terapia Cognitivo Conductual, en efecto, tendría un impacto positivo y si ayudaría a pacientes diagnosticadas con el Síndrome de Capgras.
 
-
+Link: 
 
