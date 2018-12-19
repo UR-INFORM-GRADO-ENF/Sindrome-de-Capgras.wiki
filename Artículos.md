@@ -24,13 +24,13 @@ Para la revisión bibliográfica de los modelos teóricos y de las propuestas de
 
 ****RESULTADOS:****
 - El síndrome no impide mantener la capacidad de razonamiento ni la caída del nivel de inteligencia premórbido en general. 
-- Las enfermedades con demencia, la afectación cerebral puede variar y dependiendo de las áreas afectadas los perfiles neuropsicológicos que pueden o no compartir fallos cognitivos con el síndrome de capgras. Por ello es necesario completar la ecploracion neuropsicológica con pruebas que permitan un disgnostico diferenical entre un síndrome de capgras en un paciente con demencia de base y un síndrome de capgras en un envejecimiento normal.  Para ello hay que considerar las manifestaciones neuropsicológicas tempranas de la demencia:
+- Las enfermedades con demencia, la afectación cerebral puede variar y dependiendo de las áreas afectadas los perfiles neuropsicológicos que pueden o no compartir fallos cognitivos con el síndrome de capgras. Por ello es necesario completar la exploracion neuropsicológica con pruebas que permitan un disgnostico diferencial entre un síndrome de capgras en un paciente con demencia de base y un síndrome de capgras en un envejecimiento normal.  Para ello hay que considerar las manifestaciones neuropsicológicas tempranas de la demencia:
 Alteraciones de memoria 
 Lenguaje
 Apraxia: alteraciones frecuentes de las praxias constructivas, que incluyen dibujar y copiar figuras geométricas.     También de las praxias gestuales (imitación, uso de objetos).
 Funciones ejecutivas
 
-Link:
+**Link:**
 https://github.com/UR-INFORM-GRADO-ENF/Sindrome-de-Capgras/blob/master/Art%C3%ADculo%20Michelle.pdf
 
 
