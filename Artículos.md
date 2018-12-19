@@ -69,19 +69,25 @@ https://github.com/UR-INFORM-GRADO-ENF/Sindrome-de-Capgras/blob/master/Articulo%
 Artículo 3 (Leire Ibañez)
 # Título: ¿Cómo y hasta qué punto la Terapia Cognitivo Conductual podría ayudar a pacientes con el Síndrome de Capgras?
 # Resumen: 
+
+
 1.Propósito del Estudio
 El Síndrome de Capgras se encuentra entre los síndromes más desconcertantes que existe, ya que no posee una causa específica que lo desencadene. El principal objetivo de este estudio, es buscar un posible tratamiento exitoso para el Síndrome de Capgras. A la vez, se pretende conocer más acerca del mismo y poder llegar a las personas que eventualmente se encuentren sumergidas en un sinfín de incertidumbres al tener una persona cercana con el Síndrome de Capgras. De igual manera, se buscaría incentivar a que se realicen más investigaciones en el plano científico, enfocadas en este síndrome, con el objetivo de aclarar interrogantes aún concurrentes.
 se expondrá una posible metodología para realizar un estudio que identifique el porcentaje de pacientes con dicho síndrome, que se vieron beneficiados con la terapia.
+
 2.Metodología y diseño de la investigación
-La metodología a usarse en el presente trabajo de investigación, será de modalidad cuantitativa, siguiendo la línea de causa y efecto, mediante el análisis de datos y comparación de los resultados pre y post prueba. Se buscará realizar un análisis de 15 casos específicos,
+La metodología a usarse en el presente trabajo de investigación, será de modalidad cuantitativa, siguiendo la línea de causa y efecto, mediante el análisis de datos y comparación de los resultados pre y post prueba. Se buscará realizar un análisis de 15 casos específicos.
+
   2.1-Justificación
 . Se eligió este tipo de abordaje dado que los resultados se obtendrán con datos numéricos y se realizará un análisis de estadístico de los mismos. Con esto se pretende determinar el porcentaje de personas que se vieron beneficiadas con la terapia y dado el caso, el número de síntomas reducidos.
+
   2.2-Descripción
 Dado que el Síndrome de Capgras es más común en mujeres, se decidió recolectar una muestra de 15 participantes del género femenino. Las participantes deben estar diagnosticadas con el Síndrome de Capgras en el momento que se haga el estudio, para poder realizar un análisis de casos. De igual manera, es importante que las colaboradoras, no hayan tenido ningún tipo de tratamiento, Para reducir la muestra a un número más fiable, se recolectará únicamente adultos con un rango de edad de 30 a 50 años;
   2.3-Herramientas de investigación utilizadas
 Se pretende utilizar un cuestionario estructurado (Anexo C), entrevistas personales, reportes de observación médica y social. En cuanto al cuestionario, se lo usará siguiendo la línea de pre-post prueba, es decir antes y después de exponer a las pacientes a terapia. El mismo se enfocará en calificar los sentimientos y emociones presentes hacia la persona que el paciente cree que es un  impostor. 
 1.1: 1.1 Entrevista preliminar para las pacientes diagnosticadas con el Síndrome de Capgras
 1,2: 1.2 Cuestionario estructurado para las pacientes diagnosticadas con el Síndrome de Capgras Responder según el nivel de intensidad los siguientes enunciados, siendo 1 poco o nada y 5 bastante. Nos referiremos como persona X a la persona que el paciente cree que es un impostor.
+
 3.Resultados esperados
 se espera que dicha terapia tenga un impacto positivo en las pacientes diagnosticadas con el síndrome. Como se mencionó anteriormente, el pilar fundamental de la Terapia Cognitivo Conductual es la detección de las cogniciones erróneas, para poder trabarlas en conjunto con el paciente y que éste se pueda desempeñar de manera funcional, tanto a nivel social, como personal y laboral. En cuanto a la aplicación de la metodología propuesta, se espera que al administrar el Cuestionario estructurado para las pacientes diagnosticadas con el Síndrome de Capgras (Anexo C), antes del tratamiento, la tendencia de respuesta sea en los números más bajos, resumiéndose prácticamente en el nivel de intensidad 1 o máximo 2, y después de la exposición a la Terapia Cognitivo Conductual, la tendencia de respuestas sea en números altos, ya sea en un nivel 4 o 5. Esto demostraría de manera clara que la Terapia Cognitivo Conductual, en efecto, tendría un impacto positivo y si ayudaría a pacientes diagnosticadas con el Síndrome de Capgras.
 
