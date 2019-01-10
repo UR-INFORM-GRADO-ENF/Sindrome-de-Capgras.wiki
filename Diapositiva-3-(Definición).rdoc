@@ -1,8 +1,8 @@
-= ((*((*((** Diapositiva 3 (Definición)*))*))*))
+= Diapositiva 3 (Definición)
 
-((*Enlace: https://github.com/UR-INFORM-GRADO-ENF/Sindrome-de-Capgras/blob/master/definici%C3%B3n.PNG*))
+Enlace: https://github.com/UR-INFORM-GRADO-ENF/Sindrome-de-Capgras/blob/master/definici%C3%B3n.PNG
 
-((*((*== Explicación: *))*))
+== Explicación:
 El sujeto que la padece cree que una persona, animal, u objeto, generalmente familiar, ha sido reemplazado por un impostor idéntico a esa persona. El Síndrome de Capgras es el más frecuente de los síndromes de falsa identificación delirante, los cuales se producen debido a errores durante el procesamiento de la información a lo largo del proceso de reconocimiento facial. 
 Se pude dar tanto en personas que padezcan una patología base, como el Alzheimer o el Parkinson, en cuyo caso pasaría a considerarse como un síntoma de la enfermedad, o puede presentarse como una patología pura, aunque estos casos son muy raros. 
 Se produce como consecuencia de una desconexión entre el lóbulo temporal (responsable del reconocimiento de caras y del recuerdo de información biográfica asociada) y las estructuras límbicas  (que proporcionan la sensación de familiaridad) dando como resultado un fallo en el procesamiento facial y junto a ello a la memoria, sensación de familiaridad y distorsión de la realidad.
