@@ -4,3 +4,5 @@ Enlace: https://github.com/UR-INFORM-GRADO-ENF/Sindrome-de-Capgras/blob/master/p
 
 Explicación: 
 
+
+
