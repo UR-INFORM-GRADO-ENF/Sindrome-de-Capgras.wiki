@@ -1,5 +1,5 @@
-* Diapositiva 11 (Conclusión)
+= Diapositiva 11 (Conclusión)
 
 Enlace: https://github.com/UR-INFORM-GRADO-ENF/Sindrome-de-Capgras/blob/master/Conclusi%C3%B3n.PNG
 
-Explicación: 
+== Explicación: 
