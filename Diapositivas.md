@@ -1,6 +1,7 @@
 
+* Diapositiva 1:
 
-
+https://github.com/UR-INFORM-GRADO-ENF/Sindrome-de-Capgras/blob/master/Captura.PNG
 
 
 
