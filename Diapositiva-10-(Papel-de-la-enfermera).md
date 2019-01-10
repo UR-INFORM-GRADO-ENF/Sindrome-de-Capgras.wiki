@@ -1,8 +1,8 @@
- Diapositiva 10 (Papel de la enfermera)
+# Diapositiva 10 (Papel de la enfermera)
 
 Enlace: https://github.com/UR-INFORM-GRADO-ENF/Sindrome-de-Capgras/blob/master/Papel%20de%20la%20enfermera.png
 
-Explicación: 
+## Explicación: 
 
 En esta diapositiva tratamos de explicar la verdadera importancia del papel de l@s enfermer@s en el ámbito de la salud mental.
 Hablan con los pacientes de forma individual y en grupo, y les ofrecen también una atención de enfermería práctica. Su objetivo es construir relaciones de confianza con sus pacientes, animándoles a discutir sus problemas, y escuchar sus opiniones.
